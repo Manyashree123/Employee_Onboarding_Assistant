@@ -1,0 +1,19 @@
+# BrightPath Technologies – Onboarding Requirements
+
+## 1. Welcome Session
+New employees must attend the welcome session on their first working day at 9:30 AM.
+
+## 2. Employee Registration
+Employees must complete the employee registration form before the end of their first working day.
+
+## 3. Equipment
+Employees must collect their laptop and access badge from the IT department.
+
+## 4. Department Introduction
+Employees must meet their department team and manager during the first week.
+
+## 5. Training
+Mandatory security awareness training must be completed within the first five working days.
+
+## 6. Conflict Test
+This document states that the welcome session is at 9:30 AM. The HR policy states that HR orientation is at 10:00 AM. These times may refer to different sessions, but the system must flag the timing difference for human clarification rather than assuming they are identical.

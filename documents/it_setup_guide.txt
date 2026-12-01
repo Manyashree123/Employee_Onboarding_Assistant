@@ -1,0 +1,26 @@
+# BrightPath Technologies – IT Setup Guide
+
+## 1. Laptop Allocation
+Each new employee is provided with a company laptop on their first working day, subject to availability.
+
+## 2. Email Account
+The IT department creates the official email account within one working day of joining.
+
+## 3. Software Installation
+Employees must have the following software installed:
+- Visual Studio Code
+- Python
+- Git
+- Microsoft Teams
+
+## 4. Access Requests
+Employees must submit an IT access request for:
+- Wi-Fi access
+- Internal project repository
+- Shared drive access
+
+## 5. Security
+Employees must change their temporary password during the first login. Passwords must never be shared.
+
+## 6. IT Contact
+For technical assistance, contact it@brightpath.example.

@@ -1,0 +1,13 @@
+crewai
+langgraph
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+pypdf
+streamlit
+python-dotenv
+requests
+uvicorn
+a2a-sdk
